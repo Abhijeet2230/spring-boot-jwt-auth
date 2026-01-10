@@ -129,7 +129,7 @@ POST /api/auth/register
 
 ```json
 {
-  "success": 201,
+  "status": 201,
   "message": "User registered successfully",
   "data": null
 }
