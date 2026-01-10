@@ -11,12 +11,12 @@ import lombok.Setter;
 @NoArgsConstructor
 public class ApiResponse<T> {
 
-    private boolean success;
+    private int status;     // HTTP status code
     private String message;
     private T data;
 
-    public ApiResponse(boolean success, String message) {
-        this(success, message, null);
+    public ApiResponse(int status, String message) {
+        this(status, message, null);
     }
-
 }
+

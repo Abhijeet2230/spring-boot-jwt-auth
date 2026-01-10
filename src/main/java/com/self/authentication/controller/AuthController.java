@@ -1,9 +1,11 @@
 package com.self.authentication.controller;
 
 import com.self.authentication.dto.ApiResponse;
+import com.self.authentication.dto.LoginRequest;
 import com.self.authentication.dto.RegisterRequest;
 import com.self.authentication.service.AuthService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -22,9 +24,20 @@ public class AuthController {
 
 
         authService.register(registerRequest);
-        return ResponseEntity.ok( new ApiResponse<>(true, "User registered successfully"));
+        return ResponseEntity.ok( new ApiResponse<>( HttpStatus.CREATED.value(),
+                "User registered successfully"));
 
     }
+
+
+    @PostMapping("/login")
+    public ResponseEntity<ApiResponse<Void>> login(@RequestBody LoginRequest request) {
+        authService.login(request);
+        return ResponseEntity.ok(
+                new ApiResponse<>(HttpStatus.OK.value(), "Login successful")
+        );
+    }
+
 
 
 }
