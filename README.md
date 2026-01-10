@@ -91,7 +91,7 @@ All APIs follow a **single response contract**.
 
 ```json
 {
-  "success": true,
+  "status": 200,
   "message": "Operation successful",
   "data": {}
 }
