@@ -25,5 +25,4 @@ Thumbs.db
 
 # ===== Environment / Secrets =====
 .env
-application-local.yml
-application-prod.yml
+application.yml
