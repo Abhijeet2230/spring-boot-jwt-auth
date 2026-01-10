@@ -201,7 +201,6 @@ Authorization: Bearer <JWT_TOKEN>
 * PasswordEncoder bean (BCrypt)
 * AuthenticationProvider via DaoAuthenticationProvider
 
-No magic. No deprecated APIs.
 
 ---
 
@@ -265,8 +264,6 @@ http://localhost:8080
 * Account lock after failed attempts
 * Swagger / OpenAPI
 * Docker support
-
-No fake “AI auth” nonsense.
 
 ---
 
