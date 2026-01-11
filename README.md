@@ -91,7 +91,7 @@ All APIs follow a **single response contract**.
 
 ```json
 {
-  "success": true,
+  "status": 200,
   "message": "Operation successful",
   "data": {}
 }
@@ -129,7 +129,7 @@ POST /api/auth/register
 
 ```json
 {
-  "success": 201,
+  "status": 201,
   "message": "User registered successfully",
   "data": null
 }
@@ -201,7 +201,6 @@ Authorization: Bearer <JWT_TOKEN>
 * PasswordEncoder bean (BCrypt)
 * AuthenticationProvider via DaoAuthenticationProvider
 
-No magic. No deprecated APIs.
 
 ---
 
@@ -265,8 +264,6 @@ http://localhost:8080
 * Account lock after failed attempts
 * Swagger / OpenAPI
 * Docker support
-
-No fake “AI auth” nonsense.
 
 ---
 
