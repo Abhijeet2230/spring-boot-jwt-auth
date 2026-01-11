@@ -25,3 +25,8 @@ logging:
   level:
     root: INFO
     org.hibernate.SQL: DEBUG
+
+app:
+    jwt:
+      secret: ${SPRING_APP_JWTSECRET}
+      expiration-ms: ${SPRING_APP_JWTEXPIRATIONS}

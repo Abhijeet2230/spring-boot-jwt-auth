@@ -2,6 +2,7 @@ package com.self.authentication.controller;
 
 import com.self.authentication.dto.ApiResponse;
 import com.self.authentication.dto.LoginRequest;
+import com.self.authentication.dto.LoginResponse;
 import com.self.authentication.dto.RegisterRequest;
 import com.self.authentication.service.AuthService;
 import lombok.RequiredArgsConstructor;
@@ -29,12 +30,18 @@ public class AuthController {
 
     }
 
-
     @PostMapping("/login")
-    public ResponseEntity<ApiResponse<Void>> login(@RequestBody LoginRequest request) {
-        authService.login(request);
+    public ResponseEntity<ApiResponse<LoginResponse>> login(
+            @RequestBody LoginRequest request
+    ) {
+        LoginResponse response = authService.login(request);
+
         return ResponseEntity.ok(
-                new ApiResponse<>(HttpStatus.OK.value(), "Login successful")
+                new ApiResponse<>(
+                        HttpStatus.OK.value(),
+                        "Login successful",
+                        response
+                )
         );
     }
 

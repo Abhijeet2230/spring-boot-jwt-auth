@@ -22,4 +22,8 @@ public class User {
 
     @Column(nullable = false)
     private boolean enabled = true;
+
+    private boolean accountNonLocked = true;
+    private boolean accountNonExpired = true;
+    private boolean credentialsNonExpired = true;
 }
