@@ -7,7 +7,7 @@ This project focuses on **correct authentication fundamentals**, not shortcuts o
 
 ## 📌 Purpose
 
-This project exists to:
+This project exists to::
 
 * Build authentication **the right way**
 * Follow **real backend standards**, not YouTube hacks
